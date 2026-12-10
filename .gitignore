@@ -1,0 +1,31 @@
+
+# Database configuration - Do not upload
+/src/main/webapp/WEB-INF/spring-servlet.xml
+
+# Eclipse files
+.classpath
+.project
+.settings/
+.metadata/
+
+# Maven build files
+target/
+
+# Java compiled files
+*.class
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+*.iml
+.vscode/
